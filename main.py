@@ -2,6 +2,17 @@
 
 A reusable fill-in formula for e-commerce hero shots, plus one worked
 example so the formula can be copied and adapted immediately.
+
+Why each slot earns its place:
+- PRODUCT names the hero and its finish, so the model stops inventing.
+- SURFACE grounds the object; wet slate, linen, and oak tell stories.
+- BACKGROUND color or gradient sets contrast against the product.
+- ANGLE and LENS fix perspective: 45 degrees and 85mm flatter goods.
+- LIGHTING names direction and quality, never just "good lighting".
+- PROP adds one believable detail, droplets rather than a crowd.
+- The closing guards, ultra-sharp and true color, protect the listing.
+- No text and no hands keep the frame clean for a storefront crop.
+Swap any slot, keep the order, and the prompt stays reproducible.
 """
 import os
 
